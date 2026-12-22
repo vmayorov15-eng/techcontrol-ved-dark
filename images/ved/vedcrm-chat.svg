@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="580" viewBox="0 0 840 580" fill="none">
+  <rect width="840" height="580" fill="#A1EC38"/>
+  <circle cx="740" cy="70" r="140" fill="#B8F462" opacity="0.7"/>
+  <circle cx="90" cy="520" r="130" fill="#8CE022" opacity="0.55"/>
+  <!-- Floating browser/app window -->
+  <rect x="44" y="42" width="752" height="496" rx="24" fill="#FFFFFF" stroke="rgba(15,15,15,0.08)" stroke-width="2"/>
+  <!-- Top bar -->
+  <rect x="44" y="42" width="752" height="62" rx="24" fill="#F5F5F7"/>
+  <rect x="44" y="80" width="752" height="24" fill="#F5F5F7"/>
+  <circle cx="76" cy="73" r="6" fill="#FF5F57"/>
+  <circle cx="96" cy="73" r="6" fill="#FEBC2E"/>
+  <circle cx="116" cy="73" r="6" fill="#28C840"/>
+  <rect x="148" y="58" width="186" height="30" rx="8" fill="#FFFFFF"/>
+  <text x="164" y="78" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="13" font-weight="700">vedcrm · Заказ #VED-0184</text>
+  <rect x="572" y="58" width="198" height="30" rx="15" fill="#DCE6FF"/>
+  <text x="671" y="77" text-anchor="middle" fill="#3D3BFF" font-family="Graphik, system-ui, sans-serif" font-size="12" font-weight="700">Демонстрационные данные</text>
+  <!-- Subheader -->
+  <text x="76" y="142" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="13" font-weight="500">Вся переписка привязана к карточке заказа #VED-0184</text>
+  <text x="76" y="170" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="21" font-weight="700">Единый чат с менеджером ВЭД, закупщиком и логистом</text>
+  
+  <rect x="76" y="194" width="688" height="310" rx="16" fill="#F5F5F7"/>
+  <rect x="100" y="216" width="440" height="74" rx="16" fill="#FFFFFF"/>
+  <text x="120" y="242" fill="#3D3BFF" font-family="Graphik, system-ui, sans-serif" font-size="12" font-weight="700">Специалист по закупкам в КНР · 10:14</text>
+  <text x="120" y="266" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="14">Фабрика подтвердила усиленную обрешётку без доплаты. Фото в отчёте.</text>
+
+  <rect x="230" y="304" width="510" height="74" rx="16" fill="#3D3BFF"/>
+  <text x="252" y="330" fill="rgba(255,255,255,0.8)" font-family="Graphik, system-ui, sans-serif" font-size="12" font-weight="700">Клиент (Импортёр) · 10:22</text>
+  <text x="252" y="354" fill="#FFFFFF" font-family="Graphik, system-ui, sans-serif" font-size="14">Отчёт проверили, подтверждаем подачу контейнера под погрузку.</text>
+
+  <rect x="100" y="392" width="470" height="88" rx="16" fill="#FFFFFF"/>
+  <text x="120" y="418" fill="#0D815C" font-family="Graphik, system-ui, sans-serif" font-size="12" font-weight="700">Специалист по таможне и документам · 10:35</text>
+  <text x="120" y="442" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="14">Инвойс и упаковочный лист сверены по весу нетто/брутто.</text>
+  <text x="120" y="462" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="13">Предварительная ДТ подготовлена к подаче.</text>
+  
+</svg>

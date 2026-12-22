@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Flegal\u002F[doc]","\u002Fservices\u002F[slug]","\u002Ftools\u002F[tool]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

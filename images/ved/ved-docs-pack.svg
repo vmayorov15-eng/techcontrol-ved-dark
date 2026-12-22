@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" fill="none">
+  <defs>
+    <linearGradient id="bgDoc" x1="0" y1="0" x2="920" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6A92FF"/>
+      <stop offset="0.55" stop-color="#AEC2FF"/>
+      <stop offset="1" stop-color="#DFF5EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="540" rx="24" fill="url(#bgDoc)"/>
+  <circle cx="810" cy="90" r="150" fill="#A1EC38" opacity="0.45"/>
+  <!-- Left white document sheet: Contract & Spec -->
+  <rect x="56" y="58" width="516" height="424" rx="16" fill="#FFFFFF"/>
+  <rect x="88" y="92" width="168" height="26" rx="13" fill="#EEF2FF"/>
+  <text x="172" y="109" text-anchor="middle" fill="#3D3BFF" font-family="Graphik, system-ui, sans-serif" font-size="11.5" font-weight="700">ОБРАЗЕЦ ПАКЕТА СДЕЛКИ</text>
+  <text x="88" y="150" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="21" font-weight="700">ДОГОВОР И СПЕЦИФИКАЦИЯ ВЭД</text>
+  <text x="88" y="175" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="12.5">Модель поставки, маршрут, валюта и состав работ до оплаты</text>
+  <line x1="88" y1="196" x2="516" y2="196" stroke="#E5E7EB" stroke-width="1.5"/>
+
+  <text x="88" y="226" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="14" font-weight="700">1. Договор и спецификация партии</text>
+  <text x="88" y="246" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="12.5">Артикулы, тираж, упаковка, маркировка и базис Incoterms</text>
+
+  <text x="88" y="284" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="14" font-weight="700">2. Внешнеторговый пакет (Invoice + Packing List)</text>
+  <text x="88" y="304" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="12.5">Сверка веса нетто/брутто, ТН ВЭД и сертификации</text>
+
+  <text x="88" y="342" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="14" font-weight="700">3. Декларация на товары (ДТ) и закрывающие</text>
+  <text x="88" y="362" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="12.5">Официальный выпуск груза и комплект для учёта с НДС</text>
+
+  <rect x="88" y="402" width="236" height="46" rx="10" fill="#F5F5F7"/>
+  <text x="106" y="430" fill="#0D815C" font-family="Graphik, system-ui, sans-serif" font-size="13" font-weight="700">Хранение в архиве vedcrm</text>
+  <circle cx="476" cy="424" r="28" stroke="#3D3BFF" stroke-width="2.5" fill="#EEF2FF"/>
+  <text x="476" y="428" text-anchor="middle" fill="#3D3BFF" font-family="Graphik, system-ui, sans-serif" font-size="11" font-weight="700">ВЭД</text>
+
+  <!-- Right Cobalt Blue Card -->
+  <rect x="548" y="106" width="316" height="392" rx="16" fill="#3D3BFF"/>
+  <text x="578" y="148" fill="rgba(255,255,255,0.8)" font-family="Graphik, system-ui, sans-serif" font-size="13" font-weight="500">TECHCONTROL / vedcrm</text>
+  <text x="578" y="196" fill="#FFFFFF" font-family="Graphik, system-ui, sans-serif" font-size="26" font-weight="700">КП v2</text>
+  <text x="578" y="226" fill="#FFFFFF" font-family="Graphik, system-ui, sans-serif" font-size="22" font-weight="700">Заморожено</text>
+  <rect x="578" y="248" width="256" height="1.5" fill="rgba(255,255,255,0.25)"/>
+  <text x="578" y="280" fill="rgba(255,255,255,0.9)" font-family="Graphik, system-ui, sans-serif" font-size="13.5">• 5 раздельных статей сметы</text>
+  <text x="578" y="306" fill="rgba(255,255,255,0.9)" font-family="Graphik, system-ui, sans-serif" font-size="13.5">• Валюта и дата курса указаны</text>
+  <text x="578" y="332" fill="rgba(255,255,255,0.9)" font-family="Graphik, system-ui, sans-serif" font-size="13.5">• Без скрытых доплат в пути</text>
+  <text x="578" y="358" fill="rgba(255,255,255,0.9)" font-family="Graphik, system-ui, sans-serif" font-size="13.5">• Фотоотчёт инспекции до выезда</text>
+  <rect x="578" y="422" width="176" height="40" rx="20" fill="#FFFFFF"/>
+  <text x="666" y="447" text-anchor="middle" fill="#3D3BFF" font-family="Graphik, system-ui, sans-serif" font-size="13" font-weight="700">QuoteVersion #v2</text>
+</svg>

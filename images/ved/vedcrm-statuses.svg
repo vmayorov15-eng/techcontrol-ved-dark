@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="580" viewBox="0 0 840 580" fill="none">
+  <rect width="840" height="580" fill="#A1EC38"/>
+  <circle cx="740" cy="70" r="140" fill="#B8F462" opacity="0.7"/>
+  <circle cx="90" cy="520" r="130" fill="#8CE022" opacity="0.55"/>
+  <!-- Floating browser/app window -->
+  <rect x="44" y="42" width="752" height="496" rx="24" fill="#FFFFFF" stroke="rgba(15,15,15,0.08)" stroke-width="2"/>
+  <!-- Top bar -->
+  <rect x="44" y="42" width="752" height="62" rx="24" fill="#F5F5F7"/>
+  <rect x="44" y="80" width="752" height="24" fill="#F5F5F7"/>
+  <circle cx="76" cy="73" r="6" fill="#FF5F57"/>
+  <circle cx="96" cy="73" r="6" fill="#FEBC2E"/>
+  <circle cx="116" cy="73" r="6" fill="#28C840"/>
+  <rect x="148" y="58" width="186" height="30" rx="8" fill="#FFFFFF"/>
+  <text x="164" y="78" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="13" font-weight="700">vedcrm · Заказ #VED-0184</text>
+  <rect x="572" y="58" width="198" height="30" rx="15" fill="#DCE6FF"/>
+  <text x="671" y="77" text-anchor="middle" fill="#3D3BFF" font-family="Graphik, system-ui, sans-serif" font-size="12" font-weight="700">Демонстрационные данные</text>
+  <!-- Subheader -->
+  <text x="76" y="142" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="13" font-weight="500">Маршрут: Нинбо → Екатеринбург · Ж/Д контейнер 40’ HQ</text>
+  <text x="76" y="170" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="21" font-weight="700">14 статусов контроля поставки в реальном времени</text>
+  
+  <rect x="76" y="194" width="688" height="78" rx="16" fill="#F5F5F7"/>
+  <circle cx="112" cy="233" r="14" fill="#0D815C"/><path d="M107 233l3.5 3.5 7-7" stroke="#FFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="136" y="229" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="14" font-weight="700">КП v2 заморожено</text>
+  <text x="136" y="247" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="12">12.11 · Спецификация</text>
+  <line x1="278" y1="233" x2="306" y2="233" stroke="#0D815C" stroke-width="2.5"/>
+  <circle cx="326" cy="233" r="14" fill="#0D815C"/><path d="M321 233l3.5 3.5 7-7" stroke="#FFF" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="350" y="229" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="14" font-weight="700">Инспекция пройдена</text>
+  <text x="350" y="247" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="12">24.11 · 38 фото на фабрике</text>
+  <line x1="518" y1="233" x2="546" y2="233" stroke="#3D3BFF" stroke-width="2.5"/>
+  <circle cx="566" cy="233" r="14" fill="#3D3BFF"/><circle cx="566" cy="233" r="5" fill="#FFF"/>
+  <text x="590" y="229" fill="#3D3BFF" font-family="Graphik, system-ui, sans-serif" font-size="14" font-weight="700">Погранпереход / ДТ</text>
+  <text x="590" y="247" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="12">Этап 11 из 14 · по графику</text>
+
+  <rect x="76" y="290" width="334" height="214" rx="16" fill="#F5F5F7"/>
+  <text x="98" y="322" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="15" font-weight="700">Связанные партии (M:N)</text>
+  <rect x="98" y="338" width="290" height="66" rx="12" fill="#FFFFFF"/>
+  <text x="114" y="364" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="14" font-weight="700">Груз #SH-4092 · Фабрика Нинбо</text>
+  <text x="114" y="386" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="12">12 паллет · 4 820 кг брутто · Пломба CN-88412</text>
+  <rect x="98" y="416" width="290" height="66" rx="12" fill="#FFFFFF"/>
+  <text x="114" y="442" fill="#0F0F0F" font-family="Graphik, system-ui, sans-serif" font-size="14" font-weight="700">Груз #SH-4095 · Фабрика Сучжоу</text>
+  <text x="114" y="464" fill="#5C5C5C" font-family="Graphik, system-ui, sans-serif" font-size="12">6 паллет · 1 940 кг брутто · Консолидация</text>
+
+  <rect x="430" y="290" width="334" height="214" rx="16" fill="#0F0F0F"/>
+  <text x="454" y="324" fill="#FFFFFF" font-family="Graphik, system-ui, sans-serif" font-size="15" font-weight="700">Журнал событий и ETA</text>
+  <rect x="454" y="342" width="128" height="26" rx="13" fill="#0D815C"/>
+  <text x="518" y="359" text-anchor="middle" fill="#FFFFFF" font-family="Graphik, system-ui, sans-serif" font-size="12" font-weight="700">Без задержек</text>
+  <text x="454" y="398" fill="rgba(255,255,255,0.72)" font-family="Graphik, system-ui, sans-serif" font-size="13">Прогноз прибытия на склад РФ:</text>
+  <text x="454" y="430" fill="#FFFFFF" font-family="Graphik, system-ui, sans-serif" font-size="26" font-weight="700">28 декабря · Склад ЕКБ</text>
+  <text x="454" y="468" fill="rgba(255,255,255,0.58)" font-family="Graphik, system-ui, sans-serif" font-size="12">При смещении срока система сохраняет исходный этап</text>
+  <text x="454" y="486" fill="rgba(255,255,255,0.58)" font-family="Graphik, system-ui, sans-serif" font-size="12">и фиксирует причину и обновлённый ETA.</text>
+  
+</svg>

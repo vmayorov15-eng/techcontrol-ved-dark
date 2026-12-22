@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="28" viewBox="0 0 214 28" fill="none">
+  <rect x="0" y="3" width="22" height="22" rx="6" fill="#3D3BFF"/>
+  <path d="M6 10h10M11 10v9M15.5 14.5L18 17l-2.5 2.5" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="29" y="19.5" fill="#FFFFFF" font-family="Graphik, system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="700" letter-spacing="0.03em">TECHCONTROL</text>
+  <rect x="171" y="5.5" width="41" height="17" rx="8.5" fill="rgba(255,255,255,0.22)"/>
+  <text x="191.5" y="17" text-anchor="middle" fill="#FFFFFF" font-family="Graphik, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.05em">ВЭД</text>
+</svg>
